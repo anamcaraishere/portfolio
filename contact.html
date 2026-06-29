@@ -40,6 +40,10 @@
           <span class="contact__icon">&#9993;</span>
           <div><strong>Email</strong><br>tahseenanam55@gmail.com</div>
         </a>
+        <a class="contact__item reveal" href="tel:+917903562368">
+          <span class="contact__icon">&#9742;</span>
+          <div><strong>Phone</strong><br>+91 79035 62368</div>
+        </a>
         <a class="contact__item reveal" href="https://www.linkedin.com/in/tahseen-anam-983b35215" target="_blank" rel="noopener">
           <span class="contact__icon">&#128279;</span>
           <div><strong>LinkedIn</strong><br>/in/tahseen-anam</div>
@@ -50,12 +54,13 @@
         </div>
       </div>
 
-      <form class="contact__form reveal" id="contactForm" action="mailto:tahseenanam55@gmail.com" method="post" enctype="text/plain">
+      <form class="contact__form reveal" id="contactForm" novalidate>
         <h2>Send a message</h2>
         <label>Name <input type="text" name="name" required /></label>
         <label>Email <input type="email" name="email" required /></label>
         <label>Message <textarea name="message" rows="5" required></textarea></label>
         <button type="submit" class="btn btn--gold">Send Message</button>
+        <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
         <p class="contact__note">Prefer email? Write directly to <a href="mailto:tahseenanam55@gmail.com">tahseenanam55@gmail.com</a>.</p>
       </form>
     </div>
