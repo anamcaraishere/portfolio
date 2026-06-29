@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Tahseen Anam</title>
+  <meta name="description" content="Get in touch with Tahseen Anam — email, phone, and LinkedIn." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="contact">
+  <header class="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__brand"><span class="nav__mark">&#9878;</span> Tahseen Anam</a>
+      <button class="nav__toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav__links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="experience.html">Experience</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-head">
+    <div class="container">
+      <p class="page-head__eyebrow">Let's Connect</p>
+      <h1 class="page-head__title">Contact</h1>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container contact">
+      <div class="contact__info">
+        <a class="contact__item reveal" href="mailto:tahseenanam55@gmail.com">
+          <span class="contact__icon">&#9993;</span>
+          <div><strong>Email</strong><br>tahseenanam55@gmail.com</div>
+        </a>
+        <a class="contact__item reveal" href="tel:+917903562368">
+          <span class="contact__icon">&#9742;</span>
+          <div><strong>Phone</strong><br>+91 79035 62368</div>
+        </a>
+        <a class="contact__item reveal" href="https://www.linkedin.com/in/tahseen-anam-983b35215" target="_blank" rel="noopener">
+          <span class="contact__icon">&#128279;</span>
+          <div><strong>LinkedIn</strong><br>/in/tahseen-anam</div>
+        </a>
+        <div class="contact__item reveal">
+          <span class="contact__icon">&#128205;</span>
+          <div><strong>Location</strong><br>New Delhi, India</div>
+        </div>
+      </div>
+
+      <form class="contact__form reveal" id="contactForm" action="mailto:tahseenanam55@gmail.com" method="post" enctype="text/plain">
+        <h2>Send a message</h2>
+        <label>Name <input type="text" name="name" required /></label>
+        <label>Email <input type="email" name="email" required /></label>
+        <label>Message <textarea name="message" rows="5" required></textarea></label>
+        <button type="submit" class="btn btn--gold">Send Message</button>
+        <p class="contact__note">Prefer email? Write directly to <a href="mailto:tahseenanam55@gmail.com">tahseenanam55@gmail.com</a>.</p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>&copy; <span id="year"></span> Tahseen Anam. All rights reserved.</p>
+      <div class="footer__social">
+        <a href="https://www.linkedin.com/in/tahseen-anam-983b35215" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:tahseenanam55@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
